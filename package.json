@@ -1,0 +1,20 @@
+{
+  "name": "fogbell",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Offline winter station pickups for campus volunteers",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test",
+    "build": "node build.js",
+    "start": "npm run build && node serve.js"
+  },
+  "dependencies": {
+    "@cedar-policy/cedar-wasm": "4.16.0",
+    "@fontsource-variable/manrope": "5.2.8",
+    "qrcode-generator": "1.4.4"
+  }
+}
